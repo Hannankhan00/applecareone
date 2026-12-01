@@ -779,7 +779,7 @@
     }
 
     .logoImage {
-        width: 40px;
+        width: auto;
         height: 40px;
     }
 
@@ -818,6 +818,7 @@
 
 .logoImage {
     object-fit: contain;
+    width: auto;
 }
 
 /* Service Carousel Section */

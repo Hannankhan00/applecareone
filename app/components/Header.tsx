@@ -67,16 +67,13 @@ export default function Header() {
                     <Link href="/" className={styles.logoContainer}>
                         <div className={styles.logoIconImageWrapper}>
                             <Image
-                                src="/assets/icon.png"
+                                src="/assets/logo.png"
                                 alt="Apple Care One Logo"
-                                width={70}
-                                height={70}
+                                width={120}
+                                height={57}
                                 className={styles.logoImage}
+                                priority
                             />
-                        </div>
-                        <div className={styles.logoText}>
-                            <span className={styles.logoMain}>Compact</span>
-                            <span className={styles.logoSub}>Personnel</span>
                         </div>
                     </Link>
 
