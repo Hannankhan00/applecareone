@@ -19,7 +19,7 @@ export default function Footer() {
                 <div className={styles.contactInfo}>
                     <div className={styles.contactItem}>
                         <span className={styles.label}>Call us</span>
-                        <a href="tel:01614785814" className={styles.value}>0161 478 5814</a>
+                        <a href="tel:+447360678113" className={styles.value}>+44 7360 678113</a>
                     </div>
 
                     <div className={styles.contactItem}>
@@ -30,8 +30,8 @@ export default function Footer() {
                     <div className={styles.contactItem}>
                         <span className={styles.label}>Find us at</span>
                         <p className={styles.addressValue}>
-                            Hilton House Office 1, B Block, 4th Floor,
-                            Lord Street, Stockport, England, SK1 3NA
+                            24 Greek Street,
+                            Stockport, SK3 8AB, United Kingdom
                         </p>
                     </div>
 

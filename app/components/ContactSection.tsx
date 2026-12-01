@@ -70,7 +70,7 @@ export default function ContactSection() {
                         </div>
                         <div className={styles.itemContent}>
                             <span className={styles.itemLabel}>Call Us</span>
-                            <a href="tel:01614785814" className={styles.itemValue}>0161 478 5814</a>
+                            <a href="tel:+447360678113" className={styles.itemValue}>+44 7360 678113</a>
                         </div>
                     </div>
 
@@ -92,9 +92,9 @@ export default function ContactSection() {
                         <div className={styles.itemContent}>
                             <span className={styles.itemLabel}>Head Office</span>
                             <span className={styles.itemValue}>
-                                Hilton House Office 1, B Block,<br />
-                                4th Floor, Lord Street,<br />
-                                Stockport, England, SK1 3NA
+                                24 Greek Street,<br />
+                                Stockport, SK3 8AB,<br />
+                                United Kingdom
                             </span>
                         </div>
                     </div>

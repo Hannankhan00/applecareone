@@ -39,7 +39,6 @@
   padding: 0;
 }
 
-html,
 body {
   --font-sans: var(--font-outfit), system-ui, sans-serif;
 
@@ -53,6 +52,12 @@ body {
   width: 100%;
   margin: 0;
   padding: 0;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
 }
 
 a {

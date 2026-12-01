@@ -6,8 +6,8 @@ import styles from './LocationsList.module.css';
 const locations = [
     {
         year: '2023',
-        name: 'Hilton House',
-        address: 'Office 1, B Block, 4th Floor, Lord Street, Stockport, England, SK1 3NA',
+        name: 'Greek Street',
+        address: '24 Greek Street, Stockport, SK3 8AB, United Kingdom',
         type: 'Head Office & Training',
         image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop'
     },
