@@ -9,8 +9,8 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://compactpersonnel.co.uk'),
-  title: "Compact Personnel",
+  metadataBase: new URL('https://applecareone.co.uk'),
+  title: "Apple Care One",
   description: "Helping adults with complex needs achieve incredible outcomes.",
   icons: {
     icon: '/assets/icon.png',

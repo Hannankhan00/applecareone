@@ -42,7 +42,7 @@ export default function BenefitsPage() {
             <section style={{ padding: '6rem 2rem', maxWidth: '1200px', margin: '0 auto', width: '100%' }}>
                 <h2 style={{ fontSize: '2.5rem', marginBottom: '1rem', textAlign: 'center', color: '#333' }}>Why Work With Us?</h2>
                 <p style={{ textAlign: 'center', maxWidth: '700px', margin: '0 auto 4rem auto', color: '#666', lineHeight: '1.6' }}>
-                    At Compact Personnel, we believe that happy, well-supported staff provide the best care.
+                    At Apple Care One, we believe that happy, well-supported staff provide the best care.
                     That's why we invest heavily in your wellbeing and professional development.
                 </p>
 

@@ -30,7 +30,7 @@ export default function HeadOfficeLocation() {
                 <div className={styles.headerContent}>
                     <h2 className={styles.title}>Head Office</h2>
                     <p className={styles.address}>
-                        Compact Personnel, Hilton House Office 1, B Block, 4th Floor,<br />
+                        Apple Care One, Hilton House Office 1, B Block, 4th Floor,<br />
                         Lord Street, Stockport, England, SK1 3NA
                     </p>
                 </div>
@@ -75,7 +75,7 @@ export default function HeadOfficeLocation() {
                     allowFullScreen={true}
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Compact Personnel Head Office Map"
+                    title="Apple Care One Head Office Map"
                 ></iframe>
             </motion.div>
         </section>

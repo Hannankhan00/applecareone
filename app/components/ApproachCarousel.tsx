@@ -26,7 +26,7 @@ const approaches = [
     },
     {
         title: "Success Stories",
-        description: "Discover the success stories achieved within the Compact Personnel community.",
+        description: "Discover the success stories achieved within the Apple Care One community.",
         color: "#4A6B3D",
         image: "/assets/success-stories.png"
     }

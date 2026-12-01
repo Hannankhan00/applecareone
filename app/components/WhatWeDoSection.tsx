@@ -14,7 +14,7 @@ export default function WhatWeDoSection() {
                 <div className={styles.whatWeDoContent}>
                     <FadeIn delay={0.2}>
                         <p className={styles.whatWeDoText}>
-                            At Compact Personnel, a <strong>positive approach to risk</strong> is at the heart of everything we do. In a world where people are often expected to fit into pre-defined boxes, we take a different approach which focuses on their strengths and develops their abilities.
+                            At Apple Care One, a <strong>positive approach to risk</strong> is at the heart of everything we do. In a world where people are often expected to fit into pre-defined boxes, we take a different approach which focuses on their strengths and develops their abilities.
                         </p>
                     </FadeIn>
                     <FadeIn delay={0.3}>

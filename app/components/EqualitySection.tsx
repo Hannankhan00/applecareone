@@ -28,11 +28,11 @@ export default function EqualitySection() {
                 <div className={styles.contentSide}>
                     <h2 className={styles.title}>Equality, Diversity & Inclusivity</h2>
                     <p className={styles.description}>
-                        At Compact Personnel, we strongly believe in equality and fairness for all. We adopt this view
-                        both in regards to our workforce and to the supported people that we look after. At Compact Personnel,
+                        At Apple Care One, we strongly believe in equality and fairness for all. We adopt this view
+                        both in regards to our workforce and to the supported people that we look after. At Apple Care One,
                         we respect each other and value the different backgrounds of both our staff and our supported people.
                         We believe that everyone deserves a voice and has the right to express their views and opinions.
-                        Compact Personnel promotes opportunity for all, and gives everyone a chance to achieve their
+                        Apple Care One promotes opportunity for all, and gives everyone a chance to achieve their
                         potential and succeed.
                     </p>
                     <div className={styles.buttonWrapper}>

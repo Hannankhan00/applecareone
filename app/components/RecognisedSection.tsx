@@ -18,7 +18,7 @@ export default function RecognisedSection() {
                 <div className={styles.contentSide}>
                     <h2 className={styles.title}>Recognised for our Excellence</h2>
                     <p className={styles.description}>
-                        Compact Personnel is an independent organisation 100% owned by its founders. Our Services are
+                        Apple Care One is an independent organisation 100% owned by its founders. Our Services are
                         Regulated by the Care Quality Commission as High Quality Services. We provide services for over
                         30 Local Authorities and NHS ICB's. We are one of only a small number of providers trusted to
                         deliver complex care services on the Greater Manchester Complex Care Framework. In 2024 we gained

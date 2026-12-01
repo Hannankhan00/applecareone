@@ -33,14 +33,14 @@ export default function SupportWorkerPage() {
 
                 <div className={styles.contentGrid}>
                     <p style={{ fontSize: '1.1rem', lineHeight: '1.6', marginBottom: '2rem', color: '#444' }}>
-                        Compact Personnel Limited is a leading independent provider of innovative and dynamic support services for adults with learning disabilities and associated developmental needs across the United Kingdom.
+                        Apple Care One Limited is a leading independent provider of innovative and dynamic support services for adults with learning disabilities and associated developmental needs across the United Kingdom.
                     </p>
 
                     <p style={{ fontWeight: 'bold', color: '#d32f2f', marginBottom: '2rem' }}>
                         PLEASE NOTE: We do not offer sponsorship for this role.
                     </p>
 
-                    <h3 className={styles.sectionTitle}>Why Choose Compact Personnel?</h3>
+                    <h3 className={styles.sectionTitle}>Why Choose Apple Care One?</h3>
                     <ul className={styles.list}>
                         <li className={styles.listItem}><strong>Enhanced DBS Paid for You</strong> – A smooth start to your role.</li>
                         <li className={styles.listItem}><strong>Generous Holiday Allowance</strong> – 28 days per year for support workers.</li>

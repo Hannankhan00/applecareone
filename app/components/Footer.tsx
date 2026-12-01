@@ -24,7 +24,7 @@ export default function Footer() {
 
                     <div className={styles.contactItem}>
                         <span className={styles.label}>Email us</span>
-                        <a href="mailto:info@compactpersonnel.co.uk" className={styles.value}>info@compactpersonnel.co.uk</a>
+                        <a href="mailto:info@applecareone.co.uk" className={styles.value}>info@applecareone.co.uk</a>
                     </div>
 
                     <div className={styles.contactItem}>
@@ -56,7 +56,7 @@ export default function Footer() {
                     </div>
 
                     <div className={styles.copyrightDesktop}>
-                        © Compact Personnel All rights reserved.
+                        © Apple Care One All rights reserved.
                     </div>
                 </div>
 
@@ -88,7 +88,7 @@ export default function Footer() {
                 </div>
 
                 <div className={styles.copyrightMobile}>
-                    © Compact Personnel All rights reserved.
+                    © Apple Care One All rights reserved.
                 </div>
             </motion.div>
         </footer>

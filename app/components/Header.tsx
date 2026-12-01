@@ -68,7 +68,7 @@ export default function Header() {
                         <div className={styles.logoIconImageWrapper}>
                             <Image
                                 src="/assets/icon.png"
-                                alt="Compact Personnel Logo"
+                                alt="Apple Care One Logo"
                                 width={70}
                                 height={70}
                                 className={styles.logoImage}

@@ -80,8 +80,8 @@ export default function ContactSection() {
                         </div>
                         <div className={styles.itemContent}>
                             <span className={styles.itemLabel}>Email Us</span>
-                            <a href="mailto:info@compactpersonnel.co.uk" className={styles.itemValue}>info@compactpersonnel.co.uk</a>
-                            <a href="mailto:referrals@compactpersonnel.co.uk" className={styles.itemValue} style={{ marginTop: '0.5rem' }}>referrals@compactpersonnel.co.uk</a>
+                            <a href="mailto:info@applecareone.co.uk" className={styles.itemValue}>info@applecareone.co.uk</a>
+                            <a href="mailto:referrals@applecareone.co.uk" className={styles.itemValue} style={{ marginTop: '0.5rem' }}>referrals@applecareone.co.uk</a>
                         </div>
                     </div>
 

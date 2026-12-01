@@ -31,7 +31,7 @@ export default function PhilosophySection() {
                     variants={fadeInUp}
                 >
                     <h2 className={styles.title}>
-                        The Compact Personnel <span className={styles.titleAccent}>Philosophy</span>
+                        The Apple Care One <span className={styles.titleAccent}>Philosophy</span>
                     </h2>
                     <p className={styles.subtitle}>
                         Building a future where everyone is seen, heard, and empowered to live life on their own terms.
@@ -56,7 +56,7 @@ export default function PhilosophySection() {
                         </div>
                         <h3 className={styles.cardTitle}>Inclusion & Transparency</h3>
                         <p className={styles.cardText}>
-                            At Compact Personnel, we are committed to building a fair, transparent, and inclusive culture for the people we support, their families, our employees, and stakeholders. Our equality and diversity policies go beyond compliance, we actively create environments where everyone feels seen, heard, and valued.
+                            At Apple Care One, we are committed to building a fair, transparent, and inclusive culture for the people we support, their families, our employees, and stakeholders. Our equality and diversity policies go beyond compliance, we actively create environments where everyone feels seen, heard, and valued.
                         </p>
                     </motion.div>
 
@@ -132,7 +132,7 @@ export default function PhilosophySection() {
                         <div className={styles.decorativeQuote}>"</div>
                         <h3 className={styles.cardTitle}>Walking Alongside You</h3>
                         <p className={styles.cardText}>
-                            Compact Personnel exists to walk alongside each person on their journey. We don't just provide care, we partner with individuals and their families to create pathways toward independence, fulfilment, and a life truly worth living.
+                            Apple Care One exists to walk alongside each person on their journey. We don't just provide care, we partner with individuals and their families to create pathways toward independence, fulfilment, and a life truly worth living.
                         </p>
                     </motion.div>
                 </div>

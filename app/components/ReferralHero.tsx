@@ -30,7 +30,7 @@ export default function ReferralHero() {
             >
                 <h1 className={styles.title}>Are you supporting someone in need of placement?</h1>
                 <p className={styles.subtitle}>
-                    Please complete the referral form below. Compact Personnel is here to help you find the right placement and offer support every step of the way.
+                    Please complete the referral form below. Apple Care One is here to help you find the right placement and offer support every step of the way.
                 </p>
             </motion.div>
         </section>

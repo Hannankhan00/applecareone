@@ -244,12 +244,12 @@ export async function POST(request: Request) {
 
         const transporter = createTransporter();
         const smtpUser = process.env.SMTP_USER!;
-        const recipientEmail = process.env.JOB_APPLICATION_TO ?? 'info@compactpersonnel.co.uk';
+        const recipientEmail = process.env.JOB_APPLICATION_TO ?? 'info@applecareone.co.uk';
         const fromEmail = process.env.JOB_APPLICATION_FROM ?? smtpUser;
-        const companyName = process.env.JOB_APPLICATION_COMPANY_NAME ?? 'Compact Personnel';
+        const companyName = process.env.JOB_APPLICATION_COMPANY_NAME ?? 'Apple Care One';
         const responseWindow = process.env.JOB_APPLICATION_RESPONSE_WINDOW ?? 'within 2 working days';
-        const websiteUrl = process.env.JOB_APPLICATION_WEBSITE_URL ?? 'https://compactpersonnel.co.uk';
-        const logoUrl = process.env.JOB_APPLICATION_LOGO_URL ?? 'https://compactpersonnel.co.uk/assets/icon.png';
+        const websiteUrl = process.env.JOB_APPLICATION_WEBSITE_URL ?? 'https://applecareone.co.uk';
+        const logoUrl = process.env.JOB_APPLICATION_LOGO_URL ?? 'https://applecareone.co.uk/assets/icon.png';
         const cvBuffer = Buffer.from(await cvFile.arrayBuffer());
 
         await transporter.sendMail({

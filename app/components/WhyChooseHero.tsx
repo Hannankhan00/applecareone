@@ -23,7 +23,7 @@ export default function WhyChooseHero() {
 
             <div className={styles.content}>
                 <h1 className={styles.title}>Why Choose</h1>
-                <h1 className={styles.title}>Compact Personnel?</h1>
+                <h1 className={styles.title}>Apple Care One?</h1>
             </div>
         </section>
     );

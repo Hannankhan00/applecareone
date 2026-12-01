@@ -11,7 +11,7 @@ interface CareersHeroProps {
 
 export default function CareersHero({
     title = "Join Our Team",
-    subtitle = "Build a rewarding career with Compact Personnel",
+    subtitle = "Build a rewarding career with Apple Care One",
     backgroundImageUrl
 }: CareersHeroProps) {
     const imageUrl = backgroundImageUrl || 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1920&h=1080&fit=crop';

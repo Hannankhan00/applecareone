@@ -141,15 +141,15 @@ export async function POST(request: Request) {
 
         const transporter = createTransporter();
         const smtpUser = process.env.SMTP_USER!;
-        const recipientEmail = process.env.CONTACT_FORM_TO ?? 'info@compactpersonnel.co.uk';
+        const recipientEmail = process.env.CONTACT_FORM_TO ?? 'info@applecareone.co.uk';
         const fromEmail = process.env.CONTACT_FORM_FROM ?? process.env.JOB_APPLICATION_FROM ?? smtpUser;
-        const companyName = process.env.JOB_APPLICATION_COMPANY_NAME ?? 'Compact Personnel';
+        const companyName = process.env.JOB_APPLICATION_COMPANY_NAME ?? 'Apple Care One';
         const websiteUrl = process.env.AUTO_RESPONSE_WEBSITE_URL
             ?? process.env.JOB_APPLICATION_WEBSITE_URL
-            ?? 'https://compactpersonnel.co.uk';
+            ?? 'https://applecareone.co.uk';
         const logoUrl = process.env.AUTO_RESPONSE_LOGO_URL
             ?? process.env.JOB_APPLICATION_LOGO_URL
-            ?? 'https://compactpersonnel.co.uk/assets/icon.png';
+            ?? 'https://applecareone.co.uk/assets/icon.png';
 
         const emailBody = [
             'NEW CONTACT FORM MESSAGE',
@@ -176,7 +176,7 @@ export async function POST(request: Request) {
             to: email,
             from: fromEmail,
             replyTo: recipientEmail,
-            subject: 'We received your contact message - Compact Personnel',
+            subject: 'We received your contact message - Apple Care One',
             text: [
                 `Hello ${fullName},`,
                 '',
@@ -185,7 +185,7 @@ export async function POST(request: Request) {
                 'Our team will review your message and get back to you as soon as possible.',
                 '',
                 'Kind regards,',
-                'Compact Personnel',
+                'Apple Care One',
             ].join('\n'),
             html: buildAutoResponseHtml({
                 companyName,

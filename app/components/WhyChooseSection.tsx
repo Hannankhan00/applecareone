@@ -16,10 +16,10 @@ export default function WhyChooseSection() {
                 viewport={{ once: true, margin: "-100px" }}
             >
                 <h2 className={styles.whyChooseTitle}>
-                    Why Choose Compact Personnel?
+                    Why Choose Apple Care One?
                 </h2>
                 <p className={styles.whyChooseText}>
-                    At Compact Personnel, everything we do is built around you. There is no
+                    At Apple Care One, everything we do is built around you. There is no
                     one-size-fits-all model here — your support plan is shaped around your
                     needs and your preferences. We provide lifelong, person-centered support,
                     empowering adults of all ages to live with support in a community setting.
